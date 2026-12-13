@@ -1,7 +1,7 @@
 <a href="https://kinvecta.ai">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner.svg" width="100%" alt="Kinvecta. Find your direction in AI. Free courses, hands-on labs and community nights in San Antonio, in English and Spanish.">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/banner-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/kinvecta/banner.svg" width="100%" alt="Kinvecta. Find your direction in AI. Free courses, hands-on labs and community nights in San Antonio, in English and Spanish.">
 </picture>
 </a>
 
@@ -13,8 +13,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/pillars-light.svg">
-  <img src="assets/pillars.svg" width="100%" alt="Learn: free open courses. Build: hands-on labs and tools, MIT-licensed. Meet: monthly AI community nights in San Antonio, in English and Spanish.">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/pillars-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/kinvecta/pillars.svg" width="100%" alt="Learn: free open courses. Build: hands-on labs and tools, MIT-licensed. Meet: monthly AI community nights in San Antonio, in English and Spanish.">
 </picture>
 
 ## Start here
@@ -23,18 +23,18 @@ Pick a course. Everything is free and open.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Kinvecta/how-llms-work"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-how-llms-work-light.svg">  <img src="assets/card-how-llms-work.svg" width="100%" alt="How LLMs Work"></picture></a></td>
-    <td width="50%"><a href="https://github.com/Kinvecta/ai-training"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-ai-training-light.svg">  <img src="assets/card-ai-training.svg" width="100%" alt="AI Training"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/how-llms-work"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/card-how-llms-work-light.svg">  <img src="https://www.kinvecta.ai/github-profile/kinvecta/card-how-llms-work.svg" width="100%" alt="How LLMs Work"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/ai-training"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/card-ai-training-light.svg">  <img src="https://www.kinvecta.ai/github-profile/kinvecta/card-ai-training.svg" width="100%" alt="AI Training"></picture></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Kinvecta/the-memory-layer"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-the-memory-layer-light.svg">  <img src="assets/card-the-memory-layer.svg" width="100%" alt="The Memory Layer"></picture></a></td>
-    <td width="50%"><a href="https://github.com/Kinvecta/agent-skills"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-agent-skills-light.svg">  <img src="assets/card-agent-skills.svg" width="100%" alt="Agent Skills"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/the-memory-layer"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/card-the-memory-layer-light.svg">  <img src="https://www.kinvecta.ai/github-profile/kinvecta/card-the-memory-layer.svg" width="100%" alt="The Memory Layer"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/agent-skills"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/card-agent-skills-light.svg">  <img src="https://www.kinvecta.ai/github-profile/kinvecta/card-agent-skills.svg" width="100%" alt="Agent Skills"></picture></a></td>
   </tr>
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats.svg" width="100%" alt="4 free open courses, 35 episodes on how LLMs work, 2 languages, 100% free and MIT-licensed">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/stats-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/kinvecta/stats.svg" width="100%" alt="4 free open courses, 35 episodes on how LLMs work, 2 languages, 100% free and MIT-licensed">
 </picture>
 
 ## Latest on YouTube
@@ -67,7 +67,7 @@ Monthly AI community nights in San Antonio, where people share how they actually
 
 <a href="https://kinvecta.ai">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer.svg" width="100%" alt="Find your direction in AI. kinvecta.ai">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/kinvecta/footer-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/kinvecta/footer.svg" width="100%" alt="Find your direction in AI. kinvecta.ai">
 </picture>
 </a>
