@@ -39,14 +39,16 @@ Pick a course. Everything is free and open.
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START -->
-<a href="https://www.youtube.com/@kinvecta">Watch the explainers on YouTube</a>
-<!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/SjHMfC5uubM"><img src="https://i.ytimg.com/vi/SjHMfC5uubM/mqdefault.jpg" width="32%" alt="A base model wrote about its graders #Shorts" title="A base model wrote about its graders #Shorts"></a> <a href="https://www.youtube.com/watch?v=qAPc8KDTSNs"><img src="https://i.ytimg.com/vi/qAPc8KDTSNs/mqdefault.jpg" width="32%" alt="What Anthropic Found in a Model Before It Was an Assistant" title="What Anthropic Found in a Model Before It Was an Assistant"></a> <a href="https://www.youtube.com/watch?v=eEh0VeqEbX4"><img src="https://i.ytimg.com/vi/eEh0VeqEbX4/mqdefault.jpg" width="32%" alt="The Loss Went Flat. Training Wasn&#x27;t Finished | How Large Language Models Work, Ep. 11" title="The Loss Went Flat. Training Wasn&#x27;t Finished | How Large Language Models Work, Ep. 11"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- See what's new across [our open repos](https://github.com/orgs/Kinvecta/repositories)
+- **[.github](https://github.com/Kinvecta/.github)** · [Refresh profile with one job and no third-party actions](https://github.com/Kinvecta/.github/commit/526e0fbb448b1d893a829f19ac3ac57c847e58a6) <sub>· Dec 13, 2026</sub>
+- **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Handouts: Kinvecta logo on every PDF page](https://github.com/Kinvecta/how-llms-work/commit/4f79870db2db09d4efd90d0fdecd2c2a6a11f678) <sub>· Dec 13, 2026</sub>
+- **[ai-training](https://github.com/Kinvecta/ai-training)** · [Bump @modelcontextprotocol/node](https://github.com/Kinvecta/ai-training/commit/74d2c7dc79b24a7a1cc795021a4c114044947889) <sub>· Nov 4, 2026</sub>
+- **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [README: link part 3, We Tested Our Own AI Skills 1,044 Times (youtu.be/AECWUxSO…](https://github.com/Kinvecta/agent-skills/commit/219ada5bcb6ba63249c4aa87a244d1d24417590e) <sub>· Oct 26, 2026</sub>
+- **[the-memory-layer](https://github.com/Kinvecta/the-memory-layer)** · [es/README: Spanish banner, recall ladder and animations](https://github.com/Kinvecta/the-memory-layer/commit/2b14898520afc5ecf13dccdb99c4cb75fc471100) <sub>· Oct 23, 2026</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Both lists refresh on their own every few hours.</sub>
