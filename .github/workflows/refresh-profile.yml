@@ -1,0 +1,39 @@
+name: Refresh profile
+
+# Uses no third-party actions: the org requires actions pinned to a commit SHA,
+# and this job only needs git and the Python that ships on the runner.
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: org-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      README_PATH: profile/README.md
+    steps:
+      - name: Check out
+        run: |
+          git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+      - name: Update latest videos and recently shipped
+        working-directory: repo
+        run: |
+          python3 scripts/update_videos.py
+          python3 scripts/update_activity.py
+      - name: Commit if changed
+        working-directory: repo
+        run: |
+          if git diff --quiet profile/README.md; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh latest videos and recently shipped"
+          git push
