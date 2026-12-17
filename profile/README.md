@@ -39,12 +39,12 @@ Pick a course. Everything is free and open.
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/OXXJnF7GOKY"><img src="https://i.ytimg.com/vi/OXXJnF7GOKY/mqdefault.jpg" width="32%" alt="The New York Times Sues xAI Over Grok #Shorts" title="The New York Times Sues xAI Over Grok #Shorts"></a> <a href="https://www.youtube.com/shorts/gmA11c7COxg"><img src="https://i.ytimg.com/vi/gmA11c7COxg/mqdefault.jpg" width="32%" alt="7 AI agents used a flaw. 6 of 392 reports said so #Shorts" title="7 AI agents used a flaw. 6 of 392 reports said so #Shorts"></a> <a href="https://www.youtube.com/watch?v=7XDySVzAaJc"><img src="https://i.ytimg.com/vi/7XDySVzAaJc/mqdefault.jpg" width="32%" alt="AI Agents Used a Security Flaw. 6 of 392 Reports Said So." title="AI Agents Used a Security Flaw. 6 of 392 Reports Said So."></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=amlkwGLQ0Ms"><img src="https://i.ytimg.com/vi/amlkwGLQ0Ms/mqdefault.jpg" width="32%" alt="ChatGPT Dots at $20: What a Dot Can Do, and What It Can&#x27;t" title="ChatGPT Dots at $20: What a Dot Can Do, and What It Can&#x27;t"></a> <a href="https://www.youtube.com/watch?v=i0Dck0HhTJY"><img src="https://i.ytimg.com/vi/i0Dck0HhTJY/mqdefault.jpg" width="32%" alt="Anthropic Says Claude Helped Build a Fake Recruiting Machine" title="Anthropic Says Claude Helped Build a Fake Recruiting Machine"></a> <a href="https://www.youtube.com/shorts/GODACLrYpbA"><img src="https://i.ytimg.com/vi/GODACLrYpbA/mqdefault.jpg" width="32%" alt="OpenAI Skydive: 2 Minutes vs. 11? #Shorts" title="OpenAI Skydive: 2 Minutes vs. 11? #Shorts"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/4754933f93f03ee1341fc9a349cb92e8af201321) <sub>· Dec 17, 2026</sub>
+- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/295be90c293dde164917394b901880c8ff986b72) <sub>· Dec 17, 2026</sub>
 - **[ai-training](https://github.com/Kinvecta/ai-training)** · [Keep Spanish text readable in Python confirmations and align starter and Docker…](https://github.com/Kinvecta/ai-training/commit/47a01bb28628719fed6a4df317fe2db611151e80) <sub>· Dec 16, 2026</sub>
 - **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Spanish edition: glossary 1-13, docs pages and the interactive hub](https://github.com/Kinvecta/how-llms-work/commit/aa0b55cddb89d133296a35b132db21221b880944) <sub>· Dec 14, 2026</sub>
 - **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [README: link part 3, We Tested Our Own AI Skills 1,044 Times (youtu.be/AECWUxSO…](https://github.com/Kinvecta/agent-skills/commit/219ada5bcb6ba63249c4aa87a244d1d24417590e) <sub>· Oct 26, 2026</sub>
