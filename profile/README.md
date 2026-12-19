@@ -39,12 +39,12 @@ Pick a course. Everything is free and open.
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=cAPDhJx8OfM"><img src="https://i.ytimg.com/vi/cAPDhJx8OfM/mqdefault.jpg" width="32%" alt="2.8T Parameters: Which Open AI Models Can You Download?" title="2.8T Parameters: Which Open AI Models Can You Download?"></a> <a href="https://www.youtube.com/watch?v=EMgjPdsH3NU"><img src="https://i.ytimg.com/vi/EMgjPdsH3NU/mqdefault.jpg" width="32%" alt="Gemini Agent and Workspace Minis: What Google Changed in December" title="Gemini Agent and Workspace Minis: What Google Changed in December"></a> <a href="https://www.youtube.com/shorts/ECS_qo11jzM"><img src="https://i.ytimg.com/vi/ECS_qo11jzM/mqdefault.jpg" width="32%" alt="Anthropic Says Claude Helped Build Recruitment Tools #Shorts" title="Anthropic Says Claude Helped Build Recruitment Tools #Shorts"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/Hh2ZUJ1Cg18"><img src="https://i.ytimg.com/vi/Hh2ZUJ1Cg18/mqdefault.jpg" width="32%" alt="Who Controls a Google Team Mini’s Access? #Shorts" title="Who Controls a Google Team Mini’s Access? #Shorts"></a> <a href="https://www.youtube.com/shorts/3NQAK--lYwo"><img src="https://i.ytimg.com/vi/3NQAK--lYwo/mqdefault.jpg" width="32%" alt="The biggest AI model you can download: 1.56 TB #Shorts" title="The biggest AI model you can download: 1.56 TB #Shorts"></a> <a href="https://www.youtube.com/watch?v=cAPDhJx8OfM"><img src="https://i.ytimg.com/vi/cAPDhJx8OfM/mqdefault.jpg" width="32%" alt="2.8T Parameters: Which Open AI Models Can You Download?" title="2.8T Parameters: Which Open AI Models Can You Download?"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/238719caeb8af49b8cf84feff3ecdf166a9a1930) <sub>· Dec 18, 2026</sub>
+- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/bdc715fe88b5ee1b7e64b0230d6ce7e81078868b) <sub>· Dec 18, 2026</sub>
 - **[ai-training](https://github.com/Kinvecta/ai-training)** · [Keep Spanish text readable in Python confirmations and align starter and Docker…](https://github.com/Kinvecta/ai-training/commit/47a01bb28628719fed6a4df317fe2db611151e80) <sub>· Dec 16, 2026</sub>
 - **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Spanish edition: glossary 1-13, docs pages and the interactive hub](https://github.com/Kinvecta/how-llms-work/commit/aa0b55cddb89d133296a35b132db21221b880944) <sub>· Dec 14, 2026</sub>
 - **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [README: link part 3, We Tested Our Own AI Skills 1,044 Times (youtu.be/AECWUxSO…](https://github.com/Kinvecta/agent-skills/commit/219ada5bcb6ba63249c4aa87a244d1d24417590e) <sub>· Oct 26, 2026</sub>
